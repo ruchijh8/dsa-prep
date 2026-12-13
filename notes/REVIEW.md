@@ -1,6 +1,6 @@
 # SRS Review Index
 # NeetCode 150 tracker. File "—" = not solved yet.
-# Review Date, Last Rating, Review Count, Graduated are intentionally blank (reset 2026-10-21).
+# Full reset on 2026-12-13: all rows below are unsolved.
 # Update this file whenever:
 # - A new card is added (fill File, Tag, Stage and the SRS fields)
 # - A review is completed (update Stage, Review Date, Last Rating, Review Count)
@@ -12,11 +12,11 @@
 ## Arrays & Hashing
 | File | Problem | Tag | Stage | Review Date | Last Rating | Review Count | Graduated |
 |---|---|---|---|---|---|---|---|
-| contains-duplicate-solved.md | Contains Duplicate | hashset / seen-before | 1 | 2026-10-23 | Okay | 1 | No |
-| valid-anagram-solved.md | Valid Anagram | frequency-array / int[26] | 1 | 2026-10-23 | — | 0 | No |
+| — | Contains Duplicate | hashset / seen-before | — | | | | |
+| — | Valid Anagram | frequency-array / int[26] | — | | | | |
 | — | Two Sum | hashmap / complement-lookup | — | | | | |
-| — | Group Anagrams | hashmap | — | | | | |
-| — | Top K Frequent Elements | heap / bucket-sort | — | | | | |
+| — | Group Anagrams | hashmap / sorted-key | — | | | | |
+| — | Top K Frequent Elements | bucket-sort / count-shelves | — | | | | |
 | — | Encode and Decode Strings | string / design | — | | | | |
 | — | Product of Array Except Self | prefix-product / two-pass | — | | | | |
 | — | Valid Sudoku | matrix / box-index / set | — | | | | |
